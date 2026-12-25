@@ -1,0 +1,18 @@
+{
+  "name": "aashi — Personal Command OS",
+  "short_name": "aashi",
+  "description": "Always-running AI mentor, accountability system, and 2027 mission command centre.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#07090f",
+  "theme_color": "#07090f",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "./aashi-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
